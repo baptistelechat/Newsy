@@ -16,7 +16,7 @@
 
 ## 🚀 Key Features
 
-- **Personalized digests**: subscribers get a digest of new articles every day (6am–10pm) and a weekly recap every Monday at 9am.
+- **Personalized digests**: subscribers get a digest of new articles every day (7am–7pm) and a weekly recap every Monday at 9am.
 - **Multi-source aggregation**: tracks BIM news feeds (Village BIM, Hexabim, BIMpure, Le Moniteur BIM & IA) alongside GitHub release feeds (pyRevit, PowerToys, Uptime Kuma) via their `releases.atom` URL.
 - **No duplicate news**: every sent article is tracked locally, so the same news never reaches a subscriber twice.
 - **Resilient feed parsing**: each feed is fetched and parsed independently — a single broken source never blocks the digest for everyone else.
