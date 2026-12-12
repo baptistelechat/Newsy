@@ -1,5 +1,5 @@
 ---
-id: BLK-001
+id: ZBLK-001
 type: blocker
 date: 2026-11-22
 summary: "Un flux RSS cassé bloquait silencieusement tous les envois"
@@ -7,7 +7,7 @@ tags: [rss-parser, error-isolation, cron, incident, scheduler]
 status: résolu
 ---
 
-# BLK-001 — Un flux RSS cassé bloquait silencieusement tous les envois
+# ZBLK-001 — Un flux RSS cassé bloquait silencieusement tous les envois
 
 **Friction** : Après un changement de format côté source (`hexabim.com/blog/rss`), le flux renvoyait du XML invalide. La boucle d'agrégation plantait dès ce flux, bloquant les crons quotidien et hebdomadaire sans aucun log explicite désignant la source fautive — plus aucun article envoyé pendant plusieurs semaines, alors que les autres flux fonctionnaient très bien.
 
@@ -17,4 +17,4 @@ status: résolu
 
 ## Références
 
-- [BDR-001](../decisions/BDR-001.md) — décision d'isolation systématique appliquée comme solution
+- [BDR-001](../../decisions/BDR-001.md) — décision d'isolation systématique appliquée comme solution
