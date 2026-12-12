@@ -1,7 +1,7 @@
 import cron from "node-cron";
 import Parser from "rss-parser";
 import { bot, subscribers } from "../../bot";
-import { APP_CONFIG } from "../../config";
+import { APP_CONFIG, matchesFeedFilter } from "../../config";
 import { Article } from "../../types/Article";
 import { formatDate } from "../utils";
 
@@ -26,7 +26,12 @@ cron.schedule(WEEKLY_CRON_TASK, async () => {
       try {
         const feed = await parser.parseURL(feedUrl);
         const items = feed.items
-          .filter((i) => i.pubDate && new Date(i.pubDate) >= oneWeekAgo)
+          .filter(
+            (i) =>
+              i.pubDate &&
+              new Date(i.pubDate) >= oneWeekAgo &&
+              matchesFeedFilter(feedUrl, i.title),
+          )
           .map((i) => ({
             title: i.title || "Untitled",
             link: i.link || "",

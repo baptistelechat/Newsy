@@ -1,7 +1,7 @@
 import cron from "node-cron";
 import Parser from "rss-parser";
 import { bot, subscribers } from "../../bot";
-import { APP_CONFIG } from "../../config";
+import { APP_CONFIG, matchesFeedFilter } from "../../config";
 import { Article } from "../../types/Article";
 import { loadSentArticles, saveSentArticles } from "../store/article.store";
 import { formatDate } from "../utils";
@@ -33,6 +33,7 @@ cron.schedule(DAILY_CRON_TASK, async () => {
             const pubDate = i.pubDate ? new Date(i.pubDate) : null;
             return (
               i.link &&
+              matchesFeedFilter(feedUrl, i.title) &&
               !sent[i.link!] && // non déjà envoyés
               pubDate &&
               pubDate >= recentLimit // publiés récemment
