@@ -1,6 +1,6 @@
 ## 💻 Newsy
 
-Bot Telegram auto-hébergeable en TypeScript qui agrège plusieurs flux RSS/Atom (actus BIM, releases GitHub suivies) et envoie des digests personnalisés (quotidien en semaine, récap hebdomadaire) aux abonnés.
+Bot Telegram auto-hébergeable en TypeScript qui agrège plusieurs flux RSS/Atom (actus BIM, releases GitHub suivies) et envoie des digests personnalisés (quotidien 7j/7, récap hebdomadaire) aux abonnés.
 
 ### Stack technique
 

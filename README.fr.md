@@ -16,7 +16,7 @@
 
 ## 🚀 Fonctionnalités clés
 
-- **Digests personnalisés** : les abonnés reçoivent un digest des nouveaux articles en semaine (6h–22h) et un récap hebdomadaire chaque lundi à 9h.
+- **Digests personnalisés** : les abonnés reçoivent un digest des nouveaux articles tous les jours (6h–22h) et un récap hebdomadaire chaque lundi à 9h.
 - **Agrégation multi-sources** : suit les flux d'actus BIM (Village BIM, Hexabim, BIMpure, Le Moniteur BIM & IA) ainsi que les flux de releases GitHub (pyRevit, PowerToys, Uptime Kuma) via leur URL `releases.atom`.
 - **Pas de doublons** : chaque article envoyé est mémorisé localement, pour qu'un abonné ne reçoive jamais deux fois la même actu.
 - **Parsing résilient** : chaque flux est récupéré et parsé indépendamment — une source cassée ne bloque jamais le digest pour les autres.

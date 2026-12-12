@@ -8,12 +8,12 @@ import { formatDate } from "../utils";
 
 const parser = new Parser();
 
-// 🔹 Quotidien : tous les jours de 6h à 22h du lundi au vendredi
-const DAILY_CRON_TASK = "0 6-22 * * 1-5";
+// 🔹 Quotidien : tous les jours de 6h à 22h, 7j/7
+const DAILY_CRON_TASK = "0 6-22 * * *";
 // const DAILY_CRON_TASK = "*/30 * * * * *"; // chaque 30 secondes
 const DAILY_MAX_AGE_DAYS = 3;
 
-// 🔹 Quotidien : tous les jours de 6h à 22h du lundi au vendredi
+// 🔹 Quotidien : tous les jours de 6h à 22h, 7j/7
 cron.schedule(DAILY_CRON_TASK, async () => {
   try {
     const sent = loadSentArticles(); // articles déjà envoyés
